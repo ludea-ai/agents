@@ -1,7 +1,7 @@
 {
  "agent": "catalogue",
- "date": "2026-11-30",
- "finishedAt": "2026-11-30T04:56:14Z",
+ "date": "2026-12-01",
+ "finishedAt": "2026-12-01T04:56:03Z",
  "result": "nothing-new",
  "summary": "No new publication or update request; ludea-ai.github.io#1 (Poulpy) stays on hold, no new version posted.",
  "waitingForOwner": ["Default licence for catalogue games, and whether Ludea fixes one (open since 2026-11-15)"]
