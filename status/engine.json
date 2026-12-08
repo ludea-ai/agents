@@ -1,8 +1,8 @@
 {
   "agent": "engine",
-  "date": "2026-12-07",
-  "finishedAt": "2026-12-07T03:55:45+01:00",
+  "date": "2026-12-08",
+  "finishedAt": "2026-12-08T03:55:37+01:00",
   "result": "nothing-new",
-  "summary": "Inbox empty, no open batch PR, every merged batch propagated (covers 2026-12-06: that run was delivered a day late, the session was unavailable)",
+  "summary": "Inbox empty, no open batch PR, every merged batch propagated",
   "waitingForOwner": []
 }
