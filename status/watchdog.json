@@ -1,10 +1,10 @@
 {
   "agent": "watchdog",
-  "date": "2026-12-18",
-  "checkedAt": "2026-12-18T06:10:43Z",
-  "engine": "nothing-new",
+  "date": "2026-12-20",
+  "checkedAt": "2026-12-20T06:10:58Z",
+  "engine": "missing",
   "catalogue": "nothing-new",
   "propagation": "ok",
-  "reruns": [],
-  "notified": false
+  "reruns": ["engine"],
+  "notified": true
 }
